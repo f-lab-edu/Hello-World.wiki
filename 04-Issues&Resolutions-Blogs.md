@@ -18,7 +18,7 @@
 
 #### 2. [대용량 트래픽 속에서도 처리 성능을 높이기 위해서는 무슨 작업이 필요할까요? (1) - EXPLAIN과 쿼리 튜닝](https://soolow-and-sooteady.tistory.com/6)
 
-#### 3. [대용량 트래픽 속에서도 처리 성능을 높이기 위해서는 무슨 작업이 필요할까요? (2) - 로컬 캐싱을 활용해 불필요한 조인연산 제거하기](https://soolow-and-sooteady.tistory.com/6)
+#### 3. [대용량 트래픽 속에서도 처리 성능을 높이기 위해서는 무슨 작업이 필요할까요? (2) - 로컬 캐싱과 불필요한 조인연산 제거](https://soolow-and-sooteady.tistory.com/6)
 
 ## 성능 테스트
 #### 1. [성능테스트는 왜 필요하고 어떻게 진행해야 할까요?](https://soolow-and-sooteady.tistory.com/8) 
