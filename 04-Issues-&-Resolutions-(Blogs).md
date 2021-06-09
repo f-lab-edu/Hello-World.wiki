@@ -26,6 +26,6 @@
 
 #### 2. [직접 성능테스트를 진행해보고 경과를 모니터링 해봅시다.](https://soolow-and-sooteady.tistory.com/16)
 
-#### 3. [성능에 영향을 미칠 수 있는 DB connection과 connection pool에 대해 더 자세히 알아봅시다.](https://soolow-and-sooteady.tistory.com/18)
+#### 3. [성능 개선을 위해 DB connection과 connection pool에 대해 더 자세히 알아봅시다.](https://soolow-and-sooteady.tistory.com/18)
 
 #### 4. [서버의 사양에 따라 암호화 알고리즘도 성능에 미칠 수 있습니다.](https://soolow-and-sooteady.tistory.com/21)
