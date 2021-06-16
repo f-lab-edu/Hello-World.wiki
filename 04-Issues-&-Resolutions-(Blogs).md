@@ -28,4 +28,6 @@
 
 #### 3. [성능 개선을 위해 DB connection과 connection pool에 대해 더 자세히 알아봅시다.](https://soolow-and-sooteady.tistory.com/18)
 
-#### 4. [서버의 사양에 따라 암호화 알고리즘도 성능에 미칠 수 있습니다. (1)](https://soolow-and-sooteady.tistory.com/21)
+#### 4. [서버의 사양에 따라 암호화 알고리즘도 성능에 미칠 수 있습니다.](https://soolow-and-sooteady.tistory.com/21)
+
+#### 5. [공유코어가 원인 미상의 성능 저하에 대한 원인일 수 있습니다.](https://soolow-and-sooteady.tistory.com/24)
